@@ -1,0 +1,17 @@
+{
+  "flowers17": {
+    "train": 1020,
+    "test": 340,
+    "transfer_accuracy_pct": 96.5,
+    "top3_accuracy_pct": 99.4,
+    "trained_parameters": 21777
+  },
+  "cifar10": {
+    "train": 50000,
+    "test": 10000,
+    "mlp_accuracy_pct": 54.9,
+    "mlp_parameters": 1707274,
+    "cnn_accuracy_pct": 83.0,
+    "cnn_parameters": 288746
+  }
+}
