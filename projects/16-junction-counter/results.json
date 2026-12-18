@@ -1,0 +1,46 @@
+{
+  "classifier_test_crops": 1055,
+  "classifier_accuracy_pct": 83.9,
+  "f1_by_type": {
+    "car": 0.872,
+    "bus": 0.374,
+    "truck": 0.649,
+    "motorcycle": 0.957
+  },
+  "sample_clip_counted": 5,
+  "sample_clip_true_count": 5,
+  "sample_clip_types": {
+    "car": 4,
+    "truck": 1
+  },
+  "sample_clip_true_types": {
+    "car": 5
+  },
+  "events": [
+    {
+      "time_s": 2.43,
+      "type": "car",
+      "speed_kmh": 39
+    },
+    {
+      "time_s": 3.93,
+      "type": "car",
+      "speed_kmh": 37
+    },
+    {
+      "time_s": 4.43,
+      "type": "car",
+      "speed_kmh": 41
+    },
+    {
+      "time_s": 6.9,
+      "type": "truck",
+      "speed_kmh": 41
+    },
+    {
+      "time_s": 10.1,
+      "type": "car",
+      "speed_kmh": 39
+    }
+  ]
+}
