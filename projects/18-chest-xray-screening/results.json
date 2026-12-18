@@ -1,0 +1,27 @@
+{
+  "train": 841,
+  "test": 284,
+  "split": "by patient",
+  "accuracy_pct": 80.6,
+  "always_abnormal_accuracy_pct": 55.6,
+  "auc": 0.901,
+  "auc_95_ci": [
+    0.864,
+    0.933
+  ],
+  "abnormal_precision": 0.86,
+  "abnormal_recall": 0.778,
+  "specificity": 0.841,
+  "recall_by_finding": {
+    "pneumonia": 0.738,
+    "covid": 0.938
+  },
+  "auc_by_finding": {
+    "pneumonia": 0.883,
+    "covid": 0.97
+  },
+  "shortcut_probe_auc_image_corners_only": {
+    "pneumonia": 0.687,
+    "covid": 0.532
+  }
+}
