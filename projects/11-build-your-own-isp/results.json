@@ -1,0 +1,18 @@
+{
+  "coffee": {
+    "bilinear_psnr_db": 28.72,
+    "edge_aware_psnr_db": 31.9
+  },
+  "astronaut": {
+    "bilinear_psnr_db": 27.66,
+    "edge_aware_psnr_db": 33.44
+  },
+  "chelsea": {
+    "bilinear_psnr_db": 32.56,
+    "edge_aware_psnr_db": 36.46
+  },
+  "match_to_camera_jpeg": {
+    "mean_delta_e": 10.2,
+    "exposure": 2.8
+  }
+}
