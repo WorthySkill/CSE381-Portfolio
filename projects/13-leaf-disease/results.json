@@ -1,0 +1,16 @@
+{
+  "classes": 10,
+  "train_photos": 2250,
+  "test_photos": 750,
+  "knn_baseline_accuracy_pct": 90.8,
+  "transfer_learning_accuracy_pct": 91.1,
+  "gain_points": 0.3,
+  "simulated_field_photos": {
+    "knn_accuracy_pct": 24.1,
+    "transfer_learning_accuracy_pct": 75.3
+  },
+  "macro_f1": 0.91,
+  "hardest_class": {
+    "early blight": 0.817
+  }
+}
