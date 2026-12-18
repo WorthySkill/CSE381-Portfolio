@@ -1,0 +1,49 @@
+{
+  "optical_flow_known_motion": {
+    "from_scratch": {
+      "median_error_px": 0.098,
+      "within_1px_pct": 100.0
+    },
+    "opencv": {
+      "median_error_px": 0.098,
+      "within_1px_pct": 100.0
+    }
+  },
+  "objects_segmented": 30,
+  "segmentation": {
+    "ellipse baseline": {
+      "mean_iou": 0.785,
+      "mean_dice": 0.871,
+      "ms_per_object": 0.0
+    },
+    "Otsu": {
+      "mean_iou": 0.55,
+      "mean_dice": 0.688,
+      "ms_per_object": 0.7
+    },
+    "colour distance": {
+      "mean_iou": 0.739,
+      "mean_dice": 0.818,
+      "ms_per_object": 4.1
+    },
+    "k-means": {
+      "mean_iou": 0.79,
+      "mean_dice": 0.867,
+      "ms_per_object": 17.3
+    },
+    "watershed": {
+      "mean_iou": 0.838,
+      "mean_dice": 0.893,
+      "ms_per_object": 1.2
+    },
+    "GrabCut": {
+      "mean_iou": 0.91,
+      "mean_dice": 0.949,
+      "ms_per_object": 93.9
+    }
+  },
+  "background_subtraction": {
+    "frames": 694,
+    "mean_moving_blobs": 5.0
+  }
+}
