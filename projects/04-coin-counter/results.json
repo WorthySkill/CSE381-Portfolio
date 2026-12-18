@@ -1,0 +1,18 @@
+{
+  "size_only": {
+    "coins_classified_right_pct": 99.8,
+    "scenes_total_value_exact_pct": 98.3,
+    "scenes_coin_count_right_pct": 100.0,
+    "mean_diameter_error_mm": 0.39
+  },
+  "size_and_colour": {
+    "coins_classified_right_pct": 99.8,
+    "scenes_total_value_exact_pct": 98.3,
+    "scenes_coin_count_right_pct": 100.0,
+    "mean_diameter_error_mm": 0.39
+  },
+  "real_photo_skimage_coins": {
+    "found": 24,
+    "actual": 24
+  }
+}
