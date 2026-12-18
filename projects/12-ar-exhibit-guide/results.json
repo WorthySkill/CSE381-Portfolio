@@ -1,0 +1,8 @@
+{
+  "frames": 90,
+  "markers_detected_pct": 100.0,
+  "median_rotation_error_deg": 0.45,
+  "median_position_error_pct": 0.29,
+  "mean_reprojection_error_px": 0.096,
+  "real_photo_markers_found": "6/6"
+}

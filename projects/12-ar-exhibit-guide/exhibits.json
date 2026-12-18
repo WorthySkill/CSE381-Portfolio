@@ -1,0 +1,8 @@
+{
+  "marker_mm": 80,
+  "markers": {
+    "0": {"title": "Canopic jar", "text": "Held the organs of the dead for the afterlife. Each lid shows one of the four sons of Horus.", "colour": [60, 170, 240]},
+    "1": {"title": "Computer Lab", "text": "Sample campus label. Replace this text with your own room, opening hours or project.", "colour": [120, 200, 90], "model": "box"},
+    "2": {"title": "Rosetta Stone", "text": "One decree in three scripts. Found at Rashid in 1799, it let scholars read hieroglyphs.", "colour": [200, 120, 200]}
+  }
+}
