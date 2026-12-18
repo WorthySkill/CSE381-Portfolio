@@ -1,0 +1,11 @@
+{
+  "test_images": 548,
+  "mean_people_per_image": 25.5,
+  "density_cnn_mae": 9.7,
+  "edge_baseline_mae": 16.08,
+  "always_mean_mae": 16.31,
+  "density_cnn_correlation": 0.778,
+  "edge_baseline_correlation": 0.043,
+  "crowded_zone_precision": 0.441,
+  "crowded_zone_recall": 0.192
+}
